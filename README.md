@@ -8,7 +8,7 @@ I study **when the results of AI systems and data analysis can be trusted**:
 
 I build datasets from Korean public records, pre-register analyses where I can, and release code and data.
 
-🌐 [nepersoned.github.io](https://nepersoned.github.io) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=I7LTTuUAAAAJ) · 🆔 [ORCID](https://orcid.org/0009-0002-6232-7722)
+🌐 [nepersoned.github.io](https://nepersoned.github.io) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=I7LTTuUAAAAJ) · 🆔 [ORCID](https://orcid.org/0009-0002-6232-7722) · 💼 [LinkedIn](https://www.linkedin.com/in/jinhyung-bae-b78924357)
 
 #### Research code
 
