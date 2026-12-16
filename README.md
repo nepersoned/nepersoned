@@ -2,13 +2,20 @@
 
 Undergraduate in Industrial and Management Engineering & AI Data Convergence at Hankuk University of Foreign Studies, Korea.
 
-I study **when the results of AI systems and data analysis can be trusted**:
-- **Test-time compute allocation** — how a model should spend a limited budget of attempts, and when verification or prior information actually pays off.
-- **Evaluation validity** — how look-ahead leakage, circular answer keys, or grading against one's own reading make results look better than they are.
+I work on **operations research and operations management**, with stochastic models and game theory as my main tools:
+- **Budget allocation** — how to spend a limited budget of attempts (restarts of a heuristic, samples from an AI model) across many problems, and what it is worth to know the best achievable result in advance.
+- **Evaluation and gaming** — what happens when the evidence used to judge a model or a vendor can be gamed: look-ahead leakage and other evaluation flaws, and how buyers should test, audit and contract.
 
-I build datasets from Korean public records, pre-register analyses where I can, and release code and data.
+I build datasets from Korean public records, pre-register empirical analyses where I can, and release code and data.
 
-🌐 [nepersoned.github.io](https://nepersoned.github.io) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=I7LTTuUAAAAJ) · 🆔 [ORCID](https://orcid.org/0009-0002-6232-7722) · 💼 [LinkedIn](https://www.linkedin.com/in/jinhyung-bae-b78924357)
+🌐 [jinhyungbae.dev](https://jinhyungbae.dev) · 🎓 [Google Scholar](https://scholar.google.com/citations?user=I7LTTuUAAAAJ) · 🆔 [ORCID](https://orcid.org/0009-0002-6232-7722) · 💼 [LinkedIn](https://www.linkedin.com/in/jinhyung-bae-b78924357)
+
+#### Working papers
+
+- **Allocating Restarts Across Instances: The No-Information Ceiling and the Value of Knowing the Optimum** ([arXiv](https://arxiv.org/abs/2612.07517))
+- **The Value of Floor Information in Sequential Search: Hellinger Limits and Exact Constants** ([PDF](https://jinhyungbae.dev/papers/Bae_Value_of_Floor_Information.pdf))
+- **Hindsight for Sale: Look-Ahead Leakage and Acceptance Testing of Forecasting Vendors** ([PDF](https://jinhyungbae.dev/papers/Bae_Hindsight_for_Sale.pdf))
+- **Depth Before Escalation: Self-Reported Risk Indicators, Under-Reporting, and the Design of Risk-Based Monitoring** (with Dagyo Hur; [arXiv](https://arxiv.org/abs/2612.21766))
 
 #### Research code
 
