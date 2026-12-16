@@ -14,7 +14,7 @@ I build datasets from Korean public records, pre-register empirical analyses whe
 
 - **Allocating Restarts Across Instances: The No-Information Ceiling and the Value of Knowing the Optimum** ([arXiv](https://arxiv.org/abs/2612.07517))
 - **The Value of Floor Information in Sequential Search: Hellinger Limits and Exact Constants** ([PDF](https://jinhyungbae.dev/papers/Bae_Value_of_Floor_Information.pdf))
-- **Hindsight for Sale: Look-Ahead Leakage and Acceptance Testing of Forecasting Vendors** ([PDF](https://jinhyungbae.dev/papers/Bae_Hindsight_for_Sale.pdf))
+- **Hindsight for Sale: Look-Ahead Leakage and Acceptance Testing of Forecasting Vendors** ([PDF](https://jinhyungbae.dev/papers/Bae_Hindsight_for_Sale.pdf), [SSRN](https://ssrn.com/abstract=7784241))
 - **Depth Before Escalation: Self-Reported Risk Indicators, Under-Reporting, and the Design of Risk-Based Monitoring** (with Dagyo Hur; [arXiv](https://arxiv.org/abs/2612.21766))
 
 #### Research code
